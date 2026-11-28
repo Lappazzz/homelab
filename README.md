@@ -118,3 +118,4 @@ Kotiautomaatio sekä sisäverkon VPN-yhteys on eriytetty omalle fyysiselle laitt
 
 * [ ] Varmuuskopioinnin automatisointi (esim. Proxmox Backup Server tai off-site -varmuuskopiot pilveen).
 * [ ] Docker Compose -tiedostojen ja konfiguraatioiden vieminen Git-versionhallintaan (Infrastructure as Code).
+* [ ] Uuden kiintolevyn hankinta ja asennus, ja median siirtäminen sinne.
